@@ -1,0 +1,6 @@
+{
+  "name": "Smart Eye-Strain Guard",
+  "description": "Real-time IoT eye-distance and ambient-light monitoring dashboard with desktop client integration and installable PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
